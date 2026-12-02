@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>مِسار 2027 — رفيق السائق وصيانة السيارات</title>
+    <meta
+      name="description"
+      content="تطبيق مِسار إصدار 2027 العربي المتكامل لرفيق السائق وصيانة السيارات: تنبيهات الفحص الدوري الذكية، حجز أقرب مراكز الصيانة المعتمدة، تقارير فنية لحظية، ومتجر قطع غيار أصلية."
+    />
+    <meta property="og:title" content="مِسار 2027 — رفيق السائق وصيانة السيارات" />
+    <meta
+      property="og:description"
+      content="رفيقك الذكي لصيانة المركبات في العالم العربي إصدار 2027: فحص دوري، حجز فوري لأقرب ورشة معتمدة، تقارير لحظية، وقطع غيار أصلية."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0B111E" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="مِسار" />
+    <link rel="manifest" href="/manifest.json" crossorigin="use-credentials" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <script>
+      // Capture beforeinstallprompt early before React hydrates so mobile & desktop install prompt is never missed
+      window.__masarInstallPrompt = null;
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        window.__masarInstallPrompt = e;
+        window.dispatchEvent(new CustomEvent('masar-install-ready'));
+      });
+      window.addEventListener('appinstalled', function () {
+        window.__masarInstallPrompt = null;
+        window.dispatchEvent(new CustomEvent('masar-app-installed'));
+      });
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#F6F7F9] text-slate-900 antialiased selection:bg-amber-200 selection:text-slate-950">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
