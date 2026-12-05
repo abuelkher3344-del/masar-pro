@@ -1,14 +1,14 @@
 const CACHE_NAME = 'masar-2027-v3';
 const CORE_ASSETS = [
-  '/',
-  '/index.html',
-  '/privacy.html',
-  '/manifest.json',
-  '/icon.svg',
-  '/pwa-192x192.png',
-  '/pwa-512x512.png',
-  '/pwa-maskable-512x512.png',
-  '/apple-touch-icon.png',
+  './',
+  './index.html',
+  './privacy.html',
+  './manifest.json',
+  './icon.svg',
+  './pwa-192x192.png',
+  './pwa-512x512.png',
+  './pwa-maskable-512x512.png',
+  './apple-touch-icon.png',
 ];
 
 self.addEventListener('install', (event) => {
@@ -72,7 +72,7 @@ self.addEventListener('fetch', (event) => {
           return res;
         })
         .catch(() =>
-          caches.match(request).then((m) => m || caches.match('/') || caches.match('/index.html'))
+          caches.match(request).then((m) => m || caches.match('./') || caches.match('./index.html'))
         )
     );
     return;

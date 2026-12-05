@@ -20,7 +20,7 @@ console.error = (...args: unknown[]) => {
 if ('serviceWorker' in navigator) {
   const registerSW = () => {
     navigator.serviceWorker
-      .register('/sw.js', { scope: '/' })
+      .register(import.meta.env.BASE_URL + 'sw.js', { scope: import.meta.env.BASE_URL })
       .then(() => {
         window.dispatchEvent(new CustomEvent('masar-sw-ready'));
       })

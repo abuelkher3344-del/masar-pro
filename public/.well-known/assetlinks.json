@@ -1,8 +1,12 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.onrender.masar_pro.twa",
-        "sha256_cert_fingerprints": ["7C:18:03:A5:AA:0B:8B:05:B8:32:59:04:20:26:81:8A:06:2A:48:99:96:97:AB:EE:75:A4:7C:78:F3:29:56:CC"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.abuelkher3344_del.masarpro",
+      "sha256_cert_fingerprints": [
+        "F9:C7:AC:9F:36:EF:97:43:1B:84:DA:54:77:C2:CB:A1:74:80:B5:C2:66:2C:64:0B:70:52:D9:61:C5:E3:73:B8"
+      ]
+    }
+  }
+]

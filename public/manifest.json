@@ -1,12 +1,12 @@
 {
-  "id": "/",
+  "id": "./",
   "name": "مِسار 2027 — رفيق السائق وصيانة السيارات",
   "short_name": "مِسار",
   "description": "رفيق السائق الذكي لصيانة السيارات في العالم العربي: تنبيهات الفحص الدوري 2027، أقرب مراكز الصيانة المعتمدة، تقارير فنية لحظية، وقطع غيار أصلية.",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "any",
@@ -14,8 +14,8 @@
   "related_applications": [
     {
       "platform": "play",
-      "id": "com.onrender.masar_pro.twa",
-      "url": "https://play.google.com/store/apps/details?id=com.onrender.masar_pro.twa"
+      "id": "io.github.abuelkher3344_del.masarpro",
+      "url": "https://play.google.com/store/apps/details?id=io.github.abuelkher3344_del.masarpro"
     }
   ],
   "theme_color": "#0B111E",
@@ -23,19 +23,19 @@
   "categories": ["auto", "navigation", "utilities", "shopping"],
   "icons": [
     {
-      "src": "/pwa-192x192.png",
+      "src": "./pwa-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/pwa-512x512.png",
+      "src": "./pwa-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/pwa-maskable-512x512.png",
+      "src": "./pwa-maskable-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -45,20 +45,20 @@
     {
       "name": "أقرب مركز صيانة",
       "short_name": "المراكز",
-      "url": "/?tab=workshops",
-      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+      "url": "./?tab=workshops",
+      "icons": [{ "src": "./pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
     },
     {
       "name": "التقرير الفني اللحظي",
       "short_name": "التقارير",
-      "url": "/?tab=diagnostics",
-      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+      "url": "./?tab=diagnostics",
+      "icons": [{ "src": "./pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
     },
     {
       "name": "سياسة الخصوصية",
       "short_name": "الخصوصية",
-      "url": "/privacy.html",
-      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+      "url": "./privacy.html",
+      "icons": [{ "src": "./pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ]
 }
