@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B111E" />
+    <title>سياسة الخصوصية | Privacy Policy — مِسار 2027 (Masar Pro)</title>
+    <meta
+      name="description"
+      content="سياسة الخصوصية الرسمية لتطبيق مِسار 2027 (Masar Pro) لرفيق السائق وصيانة السيارات في العالم العربي. تخزين محلي آمن على جهازك وموقع GPS اختياري فقط لمراكز الصيانة."
+    />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="canonical" href="https://masar-pro.onrender.com/privacy.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #f6f7f9;
+        --surface: #ffffff;
+        --surface-soft: #f8fafc;
+        --border: #e2e8f0;
+        --navy: #0b111e;
+        --navy-2: #111a2e;
+        --text: #0f172a;
+        --muted: #475569;
+        --amber: #d97706;
+        --amber-light: #fbbf24;
+        --amber-soft: rgba(217, 119, 6, 0.1);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: 'IBM Plex Sans Arabic', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        line-height: 1.8;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: var(--amber);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .topbar-inner {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 12px 20px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--navy);
+        font-family: 'Cairo', 'IBM Plex Sans Arabic', sans-serif;
+        font-weight: 800;
+        font-size: 1.15rem;
+      }
+
+      .brand:hover {
+        text-decoration: none;
+      }
+
+      .brand img {
+        width: 34px;
+        height: 34px;
+        border-radius: 9px;
+      }
+
+      .controls {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .lang-btn {
+        border: 1px solid var(--border);
+        background: var(--surface);
+        color: var(--muted);
+        padding: 6px 12px;
+        border-radius: 9px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        cursor: pointer;
+        font-family: inherit;
+        transition: all 0.15s ease;
+      }
+
+      .lang-btn:hover {
+        border-color: var(--navy);
+        color: var(--navy);
+      }
+
+      .lang-btn.active {
+        background: var(--navy);
+        border-color: var(--navy);
+        color: #ffffff;
+      }
+
+      .back-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        background: var(--amber-soft);
+        border: 1px solid rgba(217, 119, 6, 0.35);
+        color: #b45309;
+        padding: 6px 14px;
+        border-radius: 9px;
+        font-size: 0.8rem;
+        font-weight: 700;
+        transition: all 0.15s ease;
+      }
+
+      .back-btn:hover {
+        background: var(--navy);
+        border-color: var(--navy);
+        color: #ffffff;
+        text-decoration: none;
+      }
+
+      main {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 32px 20px 64px;
+      }
+
+      .hero-card {
+        background: linear-gradient(145deg, var(--navy) 0%, var(--navy-2) 100%);
+        color: #ffffff;
+        border-radius: 22px;
+        padding: 30px 28px;
+        margin-bottom: 28px;
+        border: 1px solid #1e293b;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(251, 191, 36, 0.14);
+        border: 1px solid rgba(251, 191, 36, 0.36);
+        color: var(--amber-light);
+        font-size: 0.78rem;
+        font-weight: 700;
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 14px;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-family: 'Cairo', 'IBM Plex Sans Arabic', sans-serif;
+        font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+        color: #ffffff;
+        line-height: 1.3;
+      }
+
+      .meta {
+        font-size: 0.85rem;
+        color: #cbd5e1;
+        margin: 0;
+      }
+
+      .highlights {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px;
+        margin-top: 22px;
+      }
+
+      .highlight-item {
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 14px;
+        padding: 16px;
+      }
+
+      .highlight-item strong {
+        display: block;
+        color: var(--amber-light);
+        font-size: 0.9rem;
+        margin-bottom: 4px;
+      }
+
+      .highlight-item span {
+        font-size: 0.83rem;
+        color: #cbd5e1;
+      }
+
+      section.policy-doc {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 28px;
+        margin-bottom: 28px;
+      }
+
+      section.policy-doc[dir='ltr'] {
+        direction: ltr;
+        text-align: left;
+      }
+
+      section.policy-doc[dir='rtl'] {
+        direction: rtl;
+        text-align: right;
+      }
+
+      .doc-header {
+        border-bottom: 1px solid var(--border);
+        padding-bottom: 16px;
+        margin-bottom: 22px;
+      }
+
+      .doc-header h2 {
+        margin: 0 0 6px;
+        font-family: 'Cairo', 'IBM Plex Sans Arabic', sans-serif;
+        font-size: 1.4rem;
+        color: var(--navy);
+      }
+
+      .doc-header p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .clause {
+        margin-bottom: 22px;
+      }
+
+      .clause:last-child {
+        margin-bottom: 0;
+      }
+
+      .clause h3 {
+        margin: 0 0 8px;
+        font-size: 1.02rem;
+        color: var(--navy);
+      }
+
+      .clause p,
+      .clause li {
+        color: #334155;
+        font-size: 0.92rem;
+        margin: 0 0 8px;
+      }
+
+      .clause ul {
+        margin: 8px 0 0;
+        padding-inline-start: 22px;
+      }
+
+      .code-pill {
+        display: inline-block;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.8rem;
+        background: var(--surface-soft);
+        border: 1px solid var(--border);
+        padding: 1px 7px;
+        border-radius: 6px;
+        color: #b45309;
+        direction: ltr;
+      }
+
+      .hero-card .code-pill {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: rgba(255, 255, 255, 0.2);
+        color: var(--amber-light);
+      }
+
+      footer {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 20px;
+        border-top: 1px solid var(--border);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+
+      .hidden {
+        display: none !important;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/">
+          <img src="/pwa-192x192.png" alt="مِسار 2027" />
+          <span>مِسار 2027 · Masar Pro</span>
+        </a>
+
+        <div class="controls">
+          <button type="button" class="lang-btn active" data-mode="both" onclick="setMode('both')">
+            العربية + English
+          </button>
+          <button type="button" class="lang-btn" data-mode="ar" onclick="setMode('ar')">
+            العربية
+          </button>
+          <button type="button" class="lang-btn" data-mode="en" onclick="setMode('en')">
+            English
+          </button>
+          <a class="back-btn" href="/">العودة للتطبيق · Back to App</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="hero-card">
+        <div class="badge">الخصوصية أولاً · Privacy-First Automotive Companion</div>
+        <h1>سياسة الخصوصية | Privacy Policy</h1>
+        <p class="meta">
+          التطبيق: <strong>مِسار 2027 — رفيق السائق وصيانة السيارات (Masar Pro)</strong> ·
+          الحزمة: <span class="code-pill">com.onrender.masar_pro.twa</span> · آخر تحديث: ديسمبر 2026 / December 2026
+        </p>
+
+        <div class="highlights">
+          <div class="highlight-item">
+            <strong>بيانات مركباتك تبقى على جهازك</strong>
+            <span>جميع بيانات المركبات والعدادات وتنبيهات الصيانة والحجوزات تُحفظ محلياً فقط داخل جهازك.</span>
+          </div>
+          <div class="highlight-item">
+            <strong>موقع GPS اختياري تماماً</strong>
+            <span>يُستخدم فقط عند ضغطك على «موقعي الحالي GPS» لعرض أقرب مراكز الصيانة وحساب المسافة دون تتبّع في الخلفية.</span>
+          </div>
+          <div class="highlight-item">
+            <strong>لا بيع بيانات ولا إعلانات متتبّعة</strong>
+            <span>لا حسابات إلزامية، ولا نبيع أو نشارك بياناتك الشخصية مع أي شركات إعلانية أو أطراف ثالثة.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ARABIC PRIVACY POLICY -->
+      <section id="ar" class="policy-doc" dir="rtl" lang="ar">
+        <div class="doc-header">
+          <h2>سياسة الخصوصية — تطبيق مِسار 2027 (Masar Pro)</h2>
+          <p>نلتزم بحماية خصوصيتك ووضوح تعامل تطبيق مِسار لرفيق السائق وصيانة السيارات مع بياناتك على أندرويد والويب.</p>
+        </div>
+
+        <div class="clause">
+          <h3>1. مقدمة ونطاق السياسة</h3>
+          <p>
+            توضّح هذه السياسة كيفية تعامل تطبيق <strong>مِسار 2027 — رفيق السائق وصيانة السيارات (Masar Pro)</strong>
+            (معرّف حزمة أندرويد: <span class="code-pill">com.onrender.masar_pro.twa</span>) مع معلوماتك عند استخدامه عبر
+            متجر Google Play أو عبر المتصفح كتطبيق ويب تقدمي (PWA). صُمّم مِسار وفق مبدأ <strong>التخزين المحلي أولاً</strong>
+            لحفظ خصوصية مركباتك وموقعك الجغرافي.
+          </p>
+        </div>
+
+        <div class="clause">
+          <h3>2. البيانات المخزنة محلياً على جهاز المستخدم</h3>
+          <p>
+            لا يتطلب التطبيق إنشاء حساب إلزامي أو تسجيل دخول، وتُحفظ بيانات استخدامك محلياً فقط داخل ذاكرة جهازك
+            (<span class="code-pill">localStorage</span> و<span class="code-pill">Service Worker Cache</span>) لتتمكن من الوصول إليها بسرعة وحتى عند ضعف الاتصال:
+          </p>
+          <ul>
+            <li>بيانات المركبات التي تضيفها (النوع، الموديل، السنة، عداد الكيلومترات، ورقم اللوحة الاختياري).</li>
+            <li>تنبيهات الفحص الدوري والصيانة، سجل حجوزات المراكز، ونقاط وقسائم برنامج المكافآت.</li>
+            <li>الدولة العربية والمدينة والعملة المختارة، وعناصر سلة قطع الغيار.</li>
+          </ul>
+          <p><strong>لا يتم رفع هذه البيانات أو تخزينها على خوادم خارجية مملوكة للمطور.</strong></p>
+        </div>
+
+        <div class="clause">
+          <h3>3. الموقع الجغرافي الاختياري (GPS) وخريطة مراكز الصيانة</h3>
+          <ul>
+            <li>إذن الموقع الجغرافي <strong>اختياري بالكامل</strong>؛ يمكنك اختيار مدينتك العربية يدوياً واستعراض جميع مراكز الصيانة المعتمدة دون منح إذن GPS مطلقاً.</li>
+            <li>عند ضغطك اختيارياً على زر «موقعي الحالي GPS»، تُستخدم إحداثياتك لحظياً فقط لتوسيط الخريطة وحساب المسافات ورسم المسار لأقرب مركز صيانة.</li>
+            <li><strong>لا يتم تتبّع موقعك في الخلفية</strong>، ولا يتم تخزين إحداثياتك على أي خادم أو مشاركتها مع جهات إعلانية.</li>
+          </ul>
+        </div>
+
+        <div class="clause">
+          <h3>4. خدمات الخرائط والخطوط المفتوحة (Third-Party Open Services)</h3>
+          <p>
+            لعرض الخرائط التفاعلية المجانية وحساب المسارات دون جمع بيانات شخصية، يتصل جهازك مباشرة عبر HTTPS بالخدمات العامة التالية:
+          </p>
+          <ul>
+            <li><span class="code-pill">tile.openstreetmap.org</span> و<span class="code-pill">openstreetmap.org</span> — لعرض خرائط الشوارع المفتوحة ومواقع مراكز الصيانة.</li>
+            <li><span class="code-pill">router.project-osrm.org</span> — اختيارياً عند الضغط على «رسم المسار» لحساب مسافة وزمن القيادة على الطرق.</li>
+            <li><span class="code-pill">fonts.googleapis.com</span> — لتحميل الخطوط العربية الواضحة.</li>
+          </ul>
+        </div>
+
+        <div class="clause">
+          <h3>5. عدم بيع البيانات وعدم وجود متتبّعات إعلانية</h3>
+          <ul>
+            <li><strong>نحن لا نبيع ولا نؤجر ولا نشارك بياناتك</strong> مع أي وسطاء بيانات أو شبكات إعلانية تحت أي ظرف.</li>
+            <li>لا يجمع التطبيق أرقام الهواتف أو جهات الاتصال أو الصور الشخصية أو معلومات البطاقات البنكية.</li>
+          </ul>
+        </div>
+
+        <div class="clause">
+          <h3>6. أذونات الجهاز</h3>
+          <ul>
+            <li><strong>الاتصال بالإنترنت:</strong> لتحميل واجهة التطبيق وبلاطات الخرائط وتحديثات المسار.</li>
+            <li><strong>الموقع الجغرافي (اختياري):</strong> فقط عند طلبك اليدوي للبحث عن أقرب مراكز الصيانة لموقعك.</li>
+            <li><strong>الإشعارات (اختياري):</strong> فقط إذا قمت بتفعيل تذكيرات الصيانة والفحص الدوري بنفسك.</li>
+          </ul>
+        </div>
+
+        <div class="clause">
+          <h3>7. خصوصية الأطفال</h3>
+          <p>
+            تطبيق مِسار 2027 موجّه لسائقي ومالكي السيارات والجمهور العام، ولا يجمع عن قصد أي معلومات شخصية من الأطفال دون سن 13 عاماً (أو السن القانوني المعمول به في بلدك).
+          </p>
+        </div>
+
+        <div class="clause">
+          <h3>8. حقوقك وحذف البيانات</h3>
+          <p>
+            تمتلك السيطرة الكاملة على جميع بياناتك المحفوظة محلياً؛ يمكنك مسح كافة بيانات التطبيق نهائياً في أي وقت من خلال إعدادات جهاز أندرويد:
+            (الإعدادات ← التطبيقات ← مِسار ← التخزين ← مسح البيانات / Clear Storage) أو من إعدادات متصفحك.
+          </p>
+        </div>
+
+        <div class="clause">
+          <h3>9. التحديثات والتواصل معنا</h3>
+          <p>
+            قد نقوم بتحديث سياسة الخصوصية هذه عند تطوير ميزات جديدة، ويظهر تاريخ آخر تحديث دائماً في أعلى هذه الصفحة.
+            لأي استفسار حول الخصوصية أو الدعم الفني، تواصل مع المطور عبر صفحة المشروع الرسمية على GitHub:
+            <a href="https://github.com/abuelkher3344-del/masar-pro" target="_blank" rel="noopener noreferrer">github.com/abuelkher3344-del/masar-pro</a>.
+          </p>
+        </div>
+      </section>
+
+      <!-- ENGLISH PRIVACY POLICY -->
+      <section id="en" class="policy-doc" dir="ltr" lang="en">
+        <div class="doc-header">
+          <h2>Privacy Policy — Masar 2027 (Masar Pro)</h2>
+          <p>We are committed to protecting your privacy and explaining clearly how Masar Pro handles data on Android (Google Play) and the Web (PWA).</p>
+        </div>
+
+        <div class="clause">
+          <h3>1. Overview &amp; Scope</h3>
+          <p>
+            This Privacy Policy describes how <strong>Masar 2027 — Driver &amp; Car Maintenance Companion (Masar Pro)</strong>
+            (Android Package ID: <span class="code-pill">com.onrender.masar_pro.twa</span>) handles data when accessed via
+            Google Play or as a Progressive Web App (PWA). Masar is built with a <strong>Local-First Privacy Architecture</strong>
+            so your vehicle details and location stay under your control.
+          </p>
+        </div>
+
+        <div class="clause">
+          <h3>2. On-Device Local Storage</h3>
+          <p>
+            No mandatory account registration or sign-in is required. Your preferences and maintenance history are stored strictly on your device using
+            <span class="code-pill">localStorage</span> and <span class="code-pill">Service Worker Cache</span> for instant access and offline reliability:
+          </p>
+          <ul>
+            <li>Vehicle profiles you enter (make, model, year, odometer reading, and optional plate label).</li>
+            <li>Periodic inspection alerts, workshop booking records, reward points, and redeemed vouchers.</li>
+            <li>Selected Arab country, city, local currency, and spare parts shopping cart items.</li>
+          </ul>
+          <p><strong>None of this information is uploaded to or stored on proprietary developer servers.</strong></p>
+        </div>
+
+        <div class="clause">
+          <h3>3. Optional Geolocation (GPS) &amp; Service Center Map</h3>
+          <ul>
+            <li>Location access is <strong>100% optional</strong>. You may browse certified service centers in any Arab city manually without granting GPS permission.</li>
+            <li>Only when you explicitly tap <em>“My Current Location (GPS)”</em> are your coordinates used in real time to center the map, measure distances, and plot driving routes to nearby service centers.</li>
+            <li>We <strong>never track your location in the background</strong>, never store your GPS coordinates on external servers, and never share location data with advertisers.</li>
+          </ul>
+        </div>
+
+        <div class="clause">
+          <h3>4. Open Map &amp; Typography Services</h3>
+          <p>
+            To deliver free interactive maps and route directions directly from your device over HTTPS, Masar connects to open public services:
+          </p>
+          <ul>
+            <li><span class="code-pill">tile.openstreetmap.org</span> &amp; <span class="code-pill">openstreetmap.org</span> — OpenStreetMap map tiles and map viewing.</li>
+            <li><span class="code-pill">router.project-osrm.org</span> — Optional turn-by-turn road geometry when you tap “Show Route”.</li>
+            <li><span class="code-pill">fonts.googleapis.com</span> — Arabic web typography.</li>
+          </ul>
+        </div>
+
+        <div class="clause">
+          <h3>5. No Selling of Data &amp; No Ad Trackers</h3>
+          <ul>
+            <li><strong>We never sell, rent, trade, or monetize your personal data</strong> to data brokers or third parties.</li>
+            <li>The app contains no third-party ad tracking SDKs and does not collect phone numbers, contacts, personal photos, or payment card numbers.</li>
+          </ul>
+        </div>
+
+        <div class="clause">
+          <h3>6. Device Permissions</h3>
+          <ul>
+            <li><strong>Internet Access:</strong> Needed to load app assets, map tiles, and route calculations.</li>
+            <li><strong>Location (Optional):</strong> Requested only when you tap the GPS button inside the Service Centers tab.</li>
+            <li><strong>Notifications (Optional):</strong> Requested only if you opt in to maintenance reminders.</li>
+          </ul>
+        </div>
+
+        <div class="clause">
+          <h3>7. Children's Privacy</h3>
+          <p>
+            Masar 2027 is an automotive maintenance utility designed for drivers and general audiences. It does not knowingly collect personal information from children under the age of 13 (or the applicable age of digital consent in your jurisdiction).
+          </p>
+        </div>
+
+        <div class="clause">
+          <h3>8. Your Rights &amp; Data Deletion</h3>
+          <p>
+            Because all application data lives exclusively on your device, you can permanently erase all saved vehicles, alerts, bookings, and preferences at any time via
+            Android Settings &rarr; Apps &rarr; Masar &rarr; Storage &rarr; Clear Storage (or by clearing site storage in your browser).
+          </p>
+        </div>
+
+        <div class="clause">
+          <h3>9. Updates &amp; Contact</h3>
+          <p>
+            We may revise this Privacy Policy as features evolve; the effective date is always shown at the top of this page. For privacy questions or support, please reach out via the official GitHub repository:
+            <a href="https://github.com/abuelkher3344-del/masar-pro" target="_blank" rel="noopener noreferrer">github.com/abuelkher3344-del/masar-pro</a>.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>&copy; 2026–2027 مِسار — Masar Pro. جميع الحقوق محفوظة · All rights reserved.</span>
+      <a href="/">العودة إلى تطبيق مِسار · Return to Masar Pro</a>
+    </footer>
+
+    <script>
+      function setMode(mode) {
+        var ar = document.getElementById('ar');
+        var en = document.getElementById('en');
+        var btns = document.querySelectorAll('.lang-btn');
+        for (var i = 0; i < btns.length; i++) {
+          btns[i].classList.toggle('active', btns[i].getAttribute('data-mode') === mode);
+        }
+        if (mode === 'ar') {
+          ar.classList.remove('hidden');
+          en.classList.add('hidden');
+          document.documentElement.lang = 'ar';
+          document.documentElement.dir = 'rtl';
+        } else if (mode === 'en') {
+          ar.classList.add('hidden');
+          en.classList.remove('hidden');
+          document.documentElement.lang = 'en';
+          document.documentElement.dir = 'ltr';
+        } else {
+          ar.classList.remove('hidden');
+          en.classList.remove('hidden');
+          document.documentElement.lang = 'ar';
+          document.documentElement.dir = 'rtl';
+        }
+      }
+    </script>
+  </body>
+</html>

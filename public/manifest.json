@@ -11,6 +11,13 @@
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "any",
   "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "play",
+      "id": "com.onrender.masar_pro.twa",
+      "url": "https://play.google.com/store/apps/details?id=com.onrender.masar_pro.twa"
+    }
+  ],
   "theme_color": "#0B111E",
   "background_color": "#0B111E",
   "categories": ["auto", "navigation", "utilities", "shopping"],
@@ -45,6 +52,12 @@
       "name": "التقرير الفني اللحظي",
       "short_name": "التقارير",
       "url": "/?tab=diagnostics",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "سياسة الخصوصية",
+      "short_name": "الخصوصية",
+      "url": "/privacy.html",
       "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ]

@@ -1,7 +1,8 @@
-const CACHE_NAME = 'masar-2027-v2';
+const CACHE_NAME = 'masar-2027-v3';
 const CORE_ASSETS = [
   '/',
   '/index.html',
+  '/privacy.html',
   '/manifest.json',
   '/icon.svg',
   '/pwa-192x192.png',
@@ -54,8 +55,8 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Never intercept Google Maps APIs or external third-party hosts
-  if (url.origin !== self.location.origin) {
+  // Never intercept external hosts (OpenStreetMap, OSRM, Fonts) or Digital Asset Links
+  if (url.origin !== self.location.origin || url.pathname.startsWith('/.well-known/')) {
     return;
   }
 
