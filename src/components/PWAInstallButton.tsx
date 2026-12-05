@@ -15,8 +15,7 @@ import {
 } from 'lucide-react';
 import { usePWAInstall } from '../hooks/usePWAInstall';
 
-const SHARED_APP_URL =
-  'https://ais-pre-6ft5sjv45cqsqnauopkhtt-576803177218.europe-west2.run.app';
+const SHARED_APP_URL = 'https://masar-pro.onrender.com';
 
 interface PWAInstallButtonProps {
   variant?: 'toolbar' | 'hero';
@@ -71,7 +70,7 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({ variant = 't
 
   const handleCopyUrl = () => {
     if (navigator.clipboard) {
-      void navigator.clipboard.writeText(SHARED_APP_URL);
+      void navigator.clipboard.writeText(standaloneUrl);
     }
     setCopied(true);
     window.setTimeout(() => setCopied(false), 1800);
@@ -83,7 +82,7 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({ variant = 't
         await navigator.share({
           title: 'مِسار 2027 — رفيق السائق وصيانة السيارات',
           text: 'ثبّت تطبيق مِسار 2027 لصيانة السيارات والفحص الدوري على هاتفك',
-          url: SHARED_APP_URL,
+          url: standaloneUrl,
         });
         return;
       } catch {
