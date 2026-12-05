@@ -128,7 +128,6 @@ export default function App() {
   const [cartOpen, setCartOpen] = useState(false);
   const [countryModalOpen, setCountryModalOpen] = useState(false);
   const [countrySearch, setCountrySearch] = useState('');
-  const [quotaExceeded, setQuotaExceeded] = useState(false);
 
   // Sync state to localStorage
   useEffect(() => {
@@ -138,13 +137,6 @@ export default function App() {
       // Ignore quota errors
     }
   }, [persisted]);
-
-  // Listen to Google Maps Platform Demo Key quota event
-  useEffect(() => {
-    const handler = () => setQuotaExceeded(true);
-    window.addEventListener('gmp-quota-exceeded', handler);
-    return () => window.removeEventListener('gmp-quota-exceeded', handler);
-  }, []);
 
   const activeCountry: ArabCountry = useMemo(
     () => ARAB_COUNTRIES.find((c) => c.code === persisted.countryCode) || ARAB_COUNTRIES[0],
@@ -346,27 +338,6 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F6F7F9] text-slate-900">
-      {/* Google Maps Platform Demo Key Quota Banner (Section 8 Case A) */}
-      {quotaExceeded && (
-        <div
-          dir="ltr"
-          className="bg-amber-50 border-b border-amber-200 text-amber-900 px-4 py-2.5 text-xs md:text-sm text-center sticky top-0 z-50 shadow-sm"
-        >
-          <span>
-            Google Maps Platform quota reached. If you are the app owner, visit{' '}
-            <a
-              href="https://developers.google.com/maps/ai/ai-studio?utm_campaign=gmp_mcp_codeassist_v1_aistudio#quota_exceeded_errors"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline font-semibold text-amber-950 hover:text-amber-800"
-            >
-              maps developer site
-            </a>{' '}
-            for instructions to update your account.
-          </span>
-        </div>
-      )}
-
       {/* Clean 3-Zone Top Navigation Bar */}
       <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200/90 no-print">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-13 md:h-16 flex items-center justify-between gap-8">
@@ -555,15 +526,15 @@ export default function App() {
         </motion.div>
       </main>
 
-      {/* Quiet Editorial Footer (Desktop) */}
-      <footer className="hidden md:block border-t border-slate-200 bg-white no-print">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
+      {/* Quiet Editorial Footer (Visible on both Mobile & Desktop for Privacy Policy compliance) */}
+      <footer className="border-t border-slate-200 bg-white mb-[60px] md:mb-0 no-print">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 md:py-6 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
           <div className="flex items-center gap-3">
             <MasarLogo compact />
             <span aria-hidden="true">·</span>
             <span>إصدار 2027 · رفيق السائق وصيانة السيارات في العالم العربي</span>
           </div>
-          <div className="flex items-center gap-5">
+          <div className="flex flex-wrap items-center gap-4 sm:gap-5">
             <button
               type="button"
               onClick={() => setCountryModalOpen(true)}
@@ -578,7 +549,13 @@ export default function App() {
             >
               برنامج المكافآت
             </button>
-            <span>تطبيق ويب تقدمي PWA لـ Android وiOS</span>
+            <a
+              href="/privacy.html"
+              className="font-semibold text-amber-700 hover:text-amber-800 hover:underline transition-colors"
+            >
+              سياسة الخصوصية
+            </a>
+            <span className="hidden sm:inline">تطبيق ويب تقدمي PWA لـ Android وiOS</span>
           </div>
         </div>
       </footer>
