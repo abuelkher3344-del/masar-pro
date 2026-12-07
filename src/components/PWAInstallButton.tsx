@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 import { usePWAInstall } from '../hooks/usePWAInstall';
 
-const SHARED_APP_URL = 'https://masar-pro.onrender.com';
+const SHARED_APP_URL = 'https://abuelkher3344-del.github.io/masar-pro/';
 
 interface PWAInstallButtonProps {
   variant?: 'toolbar' | 'hero';
@@ -37,7 +37,7 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({ variant = 't
 
   const standaloneUrl = useMemo(() => {
     if (typeof window !== 'undefined' && window.location.protocol === 'https:') {
-      return window.location.origin;
+      return new URL('./', window.location.href).href;
     }
     return SHARED_APP_URL;
   }, []);
@@ -249,7 +249,7 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({ variant = 't
                     type="text"
                     readOnly
                     dir="ltr"
-                    value={SHARED_APP_URL}
+                    value={standaloneUrl}
                     className="flex-1 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-mono text-slate-700 truncate"
                   />
                   <button

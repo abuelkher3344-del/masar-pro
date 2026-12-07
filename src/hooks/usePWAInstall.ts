@@ -48,7 +48,7 @@ export function usePWAInstall() {
     }
 
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.getRegistration('/').then((reg) => {
+      navigator.serviceWorker.getRegistration().then((reg) => {
         if (reg && (reg.active || reg.installing || reg.waiting)) {
           setSwReady(true);
         }
