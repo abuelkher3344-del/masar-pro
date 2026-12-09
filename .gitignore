@@ -6,3 +6,5 @@ coverage/
 *.log
 .env*
 !.env.example
+# Local secret codes and AdMob release info
+secret-codes-and-updates/
